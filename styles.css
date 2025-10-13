@@ -149,19 +149,63 @@ section.intro {
 
 }
 
-section p {
+section.intro p {
     margin-bottom: 20px;
+    color: #5722CD;
+    font-family: "Merriweather", serif;
+}
+
+section.intro p.contact-link {
+    color: black;
+    font-size: 24px;
+    padding-top: 150px;
+}
+
+section.intro a {
+    text-decoration: none;
+    color: #5722CD;
 }
 
 /* --------------- 4.3 Projects ------------------- */
 
-img {
+.projects {
+    background-color: #F3F6F9;
+    padding: 100px 0;
+}
+
+.projects article {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.projects article > div {
+    flex-basis: 50%;
+}
+
+.image-wrapper img {
     width: 100%;
 }
 
-.image-wrapper {
-    flex-basis: 800px;
-    flex-grow: 0;
-    flex-shrink: 1;
+.projects article > span.image-wrapper {
+    flex-basis: 50%;
+}
+
+.projects a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #5722CD;
+}
+
+.projects h2 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.projects p {
+    margin: 20px 0;
+}
+
+.projects article:nth-child(even) {
+    flex-direction: row-reverse;
 }
 /* ------------------------------- 5. Media Queries -------------------------------- */
